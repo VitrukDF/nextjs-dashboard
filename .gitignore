@@ -31,8 +31,11 @@ yarn-error.log*
 # vercel
 .vercel
 
-# cursor
+# AI / agents (local only)
 .cursor/
+.agents/
+AGENTS.md
+skills-lock.json
 
 # typescript
 *.tsbuildinfo
